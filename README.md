@@ -23,3 +23,8 @@ A simple Python program that generates a random string of user-defined length us
 
 ```bash
 git clone https://github.com/BuilderBuild/DAY-1-30-___PROJECT-1-PASSWORD-GENERATOR-PYTHON-SERIES-___
+
+
+May add more function like password checker/strength checker/ storage and all.
+
+
