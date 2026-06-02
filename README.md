@@ -1,5 +1,5 @@
 
-#30 Python Projects in 30 Days
+30 Python Projects in 30 Days
 # DAY-1-30-___PROJECT-1-PASSWORD-GENERATOR-PYTHON-SERIES-___
 🔐 Password Generator 🔐
 A CLI(Command line interface) password generator.
